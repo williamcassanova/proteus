@@ -49,7 +49,7 @@ A WebGL2-capable browser is required.
 | --- | --- |
 | [Showcase](projects/showcase.json) | Eight-second 3D character walk, floating orb and moving camera |
 | [Workshop](projects/workshop.json) | Animated workshop environment |
-| [Camping](projects/camping.v4.json) | Outdoor cinematic scene |
+| [Demo](projects/demo.json) | Example scene |
 | [Basic](projects/basic.json) | Minimal scene for learning |
 
 Open the JSON file in Studio using Open, then press Play. These are editable scene examples, not pre-rendered video previews.
