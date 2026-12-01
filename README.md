@@ -124,3 +124,10 @@ python ai/agent.py --list-skills
 Use a style ID such as `opuscar/art-deco` with `--skill`.
 Set OPUSCAR_HOME if the library is installed elsewhere. Styles are reference documents, not native engine plugins; AI adapts them to supported scene features.
 Lemo-Opuscar is by Lemomo / LemoLab. Its documentation is CC BY-NC 4.0; code and assets have separate terms. See the upstream LICENSE before reuse, especially commercial use. Upstream files are not redistributed here.
+
+### Browser AI panel
+
+Click **AI** in the header, enter an OpenAI-compatible HTTPS endpoint and API key,
+test the connection, select a discovered model, and press Enter to generate a scene.
+Keys remain in tab memory. The provider must support browser CORS.
+The browser panel uses the built-in director skill; use the CLI for the full Opuscar catalog.

@@ -58,3 +58,10 @@ Contoh operations.json:
 ```
 Browser API: studio.getScene(), studio.loadScene(scene), studio.seek(seconds),
 studio.select(id), studio.capture(). Selalu validasi dan cek frame sebelum menyatakan selesai.
+
+## Panel AI di browser
+Klik AI di header. Isi endpoint OpenAI-compatible (akhiri /v1), API key, lalu Tes koneksi & model.
+Pilih model, tulis prompt, tekan Enter atau Generate scene. Shift+Enter membuat baris baru.
+API key hanya berada di memori tab, tidak disimpan di JSON atau repository.
+Provider harus mengizinkan CORS dari browser. Endpoint HTTP hanya diizinkan untuk localhost.
+Panel memakai skill director bawaan; katalog Opuscar lengkap tersedia melalui CLI.
