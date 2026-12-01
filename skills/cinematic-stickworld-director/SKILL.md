@@ -1,0 +1,3 @@
+# Cinematic Stickworld Director — reconstructed starter
+Not the original v3.0.0 document.
+Use expressive flat illustrated characters in spatially coherent 3D scenes. Give characters distinct silhouettes, facial expressions, and poses. Use foreground, action plane, midground, background and atmosphere. Maintain prop continuity and avoid occlusion. Plan shots around narration, not arbitrary motion. Use anticipation, action, follow-through and recovery. Prefer readable framing and meaningful camera movement. Validate timeline and inspect rendered frames before claiming completion. Do not claim audio alignment or final export unless verified.

@@ -1,0 +1,10 @@
+.env
+.env.*
+*.log
+renders/
+__pycache__/
+*.mp3
+*.mp4
+*.alpha.*
+*.v0*.js
+projects/camping.v4.json
