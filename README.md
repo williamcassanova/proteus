@@ -133,3 +133,14 @@ Click **AI** in the header, enter an OpenAI-compatible HTTPS endpoint and API ke
 test the connection, select a discovered model, and press Enter to generate a scene.
 Keys remain in tab memory. The provider must support browser CORS.
 The browser panel uses the built-in director skill; use the CLI for the full Opuscar catalog.
+
+## Deploy to Vercel
+
+1. Import this GitHub repository in Vercel.
+2. Select **Other** as framework preset.
+3. Keep the repository root as Root Directory.
+4. The included vercel.json runs the static build and publishes dist.
+5. Deploy. No environment variables are required for manual editing.
+
+Use the AI panel to configure your own provider. Browser CORS and HTTPS requirements apply.
+Local Python/Chromium rendering is not available on the static website.

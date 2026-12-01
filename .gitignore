@@ -8,3 +8,5 @@ __pycache__/
 *.alpha.*
 *.v0*.js
 projects/camping.v4.json
+
+/dist/
