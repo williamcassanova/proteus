@@ -1,4 +1,4 @@
-# Stickworld Studio — panduan manusia dan AI
+# Proteus — panduan manusia dan AI
 
 ## Menjalankan di HP
 Di Termux, masuk ke folder repository:

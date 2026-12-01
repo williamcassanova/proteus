@@ -1,4 +1,4 @@
-# Stickworld Studio agent contract
+# Proteus agent contract
 Use tools/studio.py PROJECT inspect, create, validate, apply --ops FILE.
 Operations: add {object}, update {id,values}, remove {id}, keyframe {id,property,t,v}, settings {values}.
 Use stable IDs. Read skills/cinematic-stickworld-director/SKILL.md before designing scenes.

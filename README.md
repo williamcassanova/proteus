@@ -1,6 +1,6 @@
 <div align="center">
 
-# STICKWORLD STUDIO
+# PROTEUS
 
 **AI-first 3D & 2.5D Animation Workspace**
 
@@ -15,7 +15,7 @@ Create characters, direct cameras, animate scenes and build cinematic stories.
 
 </div>
 
-## What is Stickworld Studio?
+## What is Proteus?
 
 A lightweight browser-based animation workspace inspired by professional 3D editors, designed for human creators and AI agents. Scenes are portable JSON files. No cloud service is required for manual editing.
 
