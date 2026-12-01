@@ -6,6 +6,7 @@
 
 **AI-first 3D & 2.5D Animation Workspace**
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Engine](https://img.shields.io/badge/Engine-Three.js-black)
 ![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Desktop-3DDC84)
 ![AI](https://img.shields.io/badge/AI-JSON%20Scene%20API-7357D8)
@@ -147,3 +148,7 @@ Local Python/Chromium rendering is not available on the static website.
 
 ## Demo website deployment
 Import this repository in Vercel with the Other framework preset and repository root as Root Directory. The included vercel.json publishes only website/. No build or environment variables are required. The website is a landing page and illustrative motion preview; install the actual editor locally using Quick Start.
+
+## License
+
+Proteus original software is available under the [MIT License](LICENSE). Third-party components retain their own terms; see [Third-party notices](THIRD_PARTY_NOTICES.md).
