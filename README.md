@@ -22,6 +22,12 @@ Create characters, direct cameras, animate scenes and build cinematic stories.
 
 A lightweight browser-based animation workspace inspired by professional 3D editors, designed for human creators and AI agents. Scenes are portable JSON files. No cloud service is required for manual editing.
 
+## Download Android APK
+
+[**Proteus v0.2.0 Alpha 2 — Download APK**](https://github.com/williamcassanova/proteus/releases/download/v0.2.0-alpha.2/Proteus-v0.2.0-alpha2.apk)
+
+Experimental debug build; native saving requires Android 10 or newer.
+
 ## Quick start
 
 ### Android / Termux
