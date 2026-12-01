@@ -1,0 +1,2 @@
+export const waterPresets={tropical:{color:'#35b8bc',amplitude:.12,speed:1.2,opacity:.75},ocean:{color:'#245b91',amplitude:.35,speed:1,opacity:.9},river:{color:'#568f9b',amplitude:.08,speed:2,opacity:.8},lake:{color:'#497e98',amplitude:.04,speed:.5,opacity:.85}};
+export function waterHeight(x,z,t,c={}){const a=Math.max(0,Math.min(2,Number(c.amplitude??.12)||0)),s=Math.max(0,Math.min(5,Number(c.speed??1)||0)),d=(Number(c.direction)||0)*Math.PI/180;if(a===0)return 0;return a*(Math.sin((x*Math.cos(d)+z*Math.sin(d))*1.4-t*s)+.35*Math.sin(z*2.1+x*.7+t*s*.8))}

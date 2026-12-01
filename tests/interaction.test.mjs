@@ -1,0 +1,1 @@
+import assert from 'node:assert/strict';import {attachmentAt,validAttachment} from '../src/interaction.mjs';const a={character:'rig',bone:'forearmR',offset:[0,-.35,.1],start:1,end:3};assert.ok(validAttachment(a,'prop'));assert.ok(!validAttachment(a,'rig'));assert.ok(attachmentAt(a,1));assert.ok(!attachmentAt(a,3));console.log('Interaction PASS');

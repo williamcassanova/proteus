@@ -1,0 +1,1 @@
+import assert from 'node:assert/strict';import {scatter,plants} from '../src/vegetation.mjs';const m={vertices:[[0,1,0],[2,2,3]]};for(const preset of Object.keys(plants)){const a=scatter(m,{preset,count:5});assert.equal(a.length,20);assert.deepEqual(a,scatter(m,{preset,count:5}));assert.equal(new Set(a.map(o=>o.id)).size,a.length)}console.log('Vegetation PASS: 4 presets');

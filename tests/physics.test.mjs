@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {bakePhysics} from '../src/physics.mjs';
+const s={duration:2,objects:[{id:'a',type:'box',position:[0,3,0],physics:{enabled:true,restitution:0}}]};const out=bakePhysics(s);assert.equal(out.tracks[0].keys.length,61);assert.equal(out.tracks[0].keys.at(-1).v[1],.5);assert.equal(s.tracks,undefined);assert.ok(out.tracks[0].keys[10].v[1]<3);console.log('Physics regression PASS');

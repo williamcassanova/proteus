@@ -1,0 +1,1 @@
+import assert from 'node:assert/strict';import {clipGain,waveform} from '../src/audio-mix.mjs';const c={start:2,duration:10,volume:.8,fadeIn:2,fadeOut:2};assert.equal(clipGain(c,1),0);assert.equal(clipGain(c,3),.4);assert.equal(clipGain(c,11),.4);assert.deepEqual(waveform([-.5,.2,.7,0],2),[.5,.7]);console.log('Audio mix PASS');

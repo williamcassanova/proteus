@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {animalPose} from '../src/animal-motion.mjs';import {instantiateBuiltin} from '../src/builtin-assets.mjs';
+const a=instantiateBuiltin('Animals','Cat','cat');assert.ok(a.every(x=>x.animal.kind==='Cat'));assert.notEqual(animalPose('Cat','walk',.2,2,[0,0,0]).rotation[0],0);assert.notEqual(animalPose('Fish','swim',.2,1,[0,0,0]).rotation[1],0);console.log('Animal motion PASS');

@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {catalog,instantiateBuiltin,surfaces} from '../src/builtin-assets.mjs';
+let count=0;for(const [c,items] of Object.entries(catalog))for(const n of Object.keys(items)){const a=instantiateBuiltin(c,n,'test');assert.ok(a.length);assert.equal(new Set(a.map(o=>o.id)).size,a.length);assert.ok(a.every(o=>o.position.every(Number.isFinite)));count++}assert.equal(count,92);assert.equal(surfaces.length,11);console.log('Built-in assets PASS: '+count);

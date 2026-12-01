@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {sampleTrack,retime,ease} from '../src/animation.mjs';
+const tr={interpolation:'step',keys:[{t:0,v:[0,0,0]},{t:1,v:[1,2,3]},{t:2,v:[2,4,6]}]};assert.deepEqual(sampleTrack(tr,2),[2,4,6]);assert.deepEqual(sampleTrack(tr,1),[1,2,3]);assert.equal(ease(.5,'easeIn'),.25);assert.equal(retime(tr,1,1.5,2).keys[1].t,1.5);assert.throws(()=>retime(tr,1,2,2));console.log('Animation regression PASS');

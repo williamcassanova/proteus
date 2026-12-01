@@ -1,0 +1,4 @@
+import {instantiateCharacter,instantiate3D} from './characters.mjs';
+export const styles=['human','hat','robot','helmet','armor','glasses','hood','alien','voxel'];
+export function customizeCharacter(base,config={}){const o={...base};for(const k of ['color','hairColor','skinColor','pantsColor'])if(/^#[0-9a-f]{6}$/i.test(config[k]||''))o[k]=config[k];if(typeof config.name==='string')o.name=config.name.trim().slice(0,80)||o.name;if(o.type==='rigCharacter'&&styles.includes(config.style))o.style=config.style;if(['idle','walk','talk'].includes(config.motion))o.motion=config.motion;if(['neutral','happy','surprised'].includes(config.expression))o.expression=config.expression;const size=Math.max(.25,Math.min(3,Number(config.size)||1));o.scale=[size,size,size];return o}
+export function newCharacter(type,id,config){return customizeCharacter(type==='3d'?instantiate3D(0,id):instantiateCharacter(0,id),config)}

@@ -1,0 +1,1 @@
+import assert from 'node:assert/strict';import {makeShot,sceneAt,sequenceDuration} from '../src/storyboard.mjs';const s={duration:3,objects:[]},a=[makeShot(s,'A'),makeShot(s,'B')];assert.equal(sequenceDuration(a),6);assert.equal(sceneAt(a,3).index,1);assert.equal(sceneAt(a,4).local,1);assert.equal(sceneAt(a,6),null);assert.notEqual(a[0].scene,s);console.log('Storyboard PASS');

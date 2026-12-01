@@ -1,0 +1,1 @@
+{"apiVersion":1,"id":"proteus.example","name":"Example geometry tools","tools":[{"name":"Create gold cube","operations":[{"action":"add","id":"plugin_gold_cube","type":"box","values":{"position":[0,1,0]}},{"action":"preset","id":"plugin_gold_cube","name":"gold"}]}]}

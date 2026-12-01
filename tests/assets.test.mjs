@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {makeAsset,instantiate,searchAssets} from '../src/assets.mjs';
+const o={id:'x',type:'mesh',parent:'p',mesh:{vertices:[[0,0,0]]}};const a=makeAsset(o,'Rock','Nature');const b=instantiate(a,'y');assert.equal(b.id,'y');assert.equal(b.parent,undefined);b.mesh.vertices[0][0]=2;assert.equal(a.object.mesh.vertices[0][0],0);assert.equal(searchAssets([a],'nature').length,1);console.log('Assets regression PASS');

@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {applyOperations} from '../src/agent-ops.mjs';
+const s={duration:3,objects:[],tracks:[]};const d=applyOperations(s,[{action:'add',id:'cube',type:'box'},{action:'preset',id:'cube',name:'gold'},{action:'key',id:'cube',property:'position',t:1,value:[1,2,3]}]);assert.equal(d.objects[0].metalness,1);assert.equal(d.tracks.length,1);assert.equal(s.objects.length,0);assert.throws(()=>applyOperations(d,[{action:'set',id:'cube',values:{id:'bad'}}]));console.log('Agent regression PASS');

@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {parseOBJ,exportOBJ,parseSTL} from '../src/interchange.mjs';
+const m=parseOBJ('v 0 0 0\nv 1 0 0\nv 0 1 0\nf -3 -2 -1');assert.deepEqual(parseOBJ(exportOBJ(m)),m);assert.throws(()=>parseOBJ('v 0 0 0\nf 1 2 3'));const b=new ArrayBuffer(134),v=new DataView(b);v.setUint32(80,1,true);v.setFloat32(108,1,true);assert.equal(parseSTL(b).faces.length,1);console.log('Interchange regression PASS');

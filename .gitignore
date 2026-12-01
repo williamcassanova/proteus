@@ -10,3 +10,7 @@ __pycache__/
 projects/camping.v4.json
 
 /dist/
+
+/android-web/
+/android/
+/node_modules/

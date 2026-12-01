@@ -1,6 +1,6 @@
 """Shared scene validation for Studio and AI."""
 import math
-TYPES={'box','sphere','cylinder','cone','plane','light','character','rigCharacter','brain','group','pointLight','spotLight','ambientLight'}
+TYPES={'gltf','mesh','box','sphere','cylinder','cone','plane','light','character','rigCharacter','brain','group','pointLight','spotLight','ambientLight'}
 def number(x):
     return type(x) in (int,float) and math.isfinite(x)
 def vector(x):
@@ -16,6 +16,10 @@ def validate(d):
         if not isinstance(o['id'],str) or not o['id'] or o['type'] not in TYPES: raise ValueError('Invalid object')
         for k in ('position','rotation','scale'):
             if k in o and not vector(o[k]): raise ValueError(k)
+        if o['type']=='mesh':
+            m=o.get('mesh',{});vs=m.get('vertices',[]);fs=m.get('faces',[])
+            if not 3<=len(vs)<=100000 or not all(map(vector,vs)) or not fs: raise ValueError('Invalid mesh')
+            if any(len(f)<3 or any(type(i) is not int or not 0<=i<len(vs) for i in f) for f in fs): raise ValueError('Invalid mesh face')
         seen={o['id']}; parent=o.get('parent')
         while parent is not None:
             if parent in seen or parent not in ids: raise ValueError('Invalid hierarchy')

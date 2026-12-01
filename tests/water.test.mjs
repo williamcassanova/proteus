@@ -1,0 +1,1 @@
+import assert from 'node:assert/strict';import {waterHeight,waterPresets} from '../src/water.mjs';for(const c of Object.values(waterPresets)){assert.ok(Number.isFinite(waterHeight(1,2,3,c)));assert.notEqual(waterHeight(1,2,0,c),waterHeight(1,2,1,c));assert.equal(waterHeight(1,2,3,{...c,amplitude:0}),0)}console.log('Water PASS: 4 presets');

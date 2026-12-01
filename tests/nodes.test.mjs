@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {evaluateGraph,defaultGraph} from '../src/nodes.mjs';
+const g=defaultGraph();assert.equal(evaluateGraph(g).roughness,.4);g.nodes.push({id:'m',type:'multiply',inputs:{a:'rough',b:'rough'}});g.nodes[2].inputs.roughness='m';assert.ok(Math.abs(evaluateGraph(g).roughness-.16)<1e-8);g.nodes.at(-1).inputs.a='m';assert.throws(()=>evaluateGraph(g),/cycle/);console.log('Node regression PASS');

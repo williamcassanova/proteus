@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {buildEnvironment,environments} from '../src/environment-builder.mjs';
+for(const preset of environments){const a=buildEnvironment({preset}),b=buildEnvironment({preset});assert.deepEqual(a,b);assert.ok(a.objects.length>1);assert.equal(new Set(a.objects.map(o=>o.id)).size,a.objects.length);assert.ok(a.objects.every(o=>o.position.every(Number.isFinite)))}console.log('Environment presets PASS: '+environments.length);

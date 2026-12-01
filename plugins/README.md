@@ -1,0 +1,2 @@
+# Proteus declarative plugin API v1
+Import example.json using Plugins. Plugins are session-only. Manifest fields: apiVersion (1), id, name, tools. Each tool has name and operations. Allowed operations: add, set, preset, key, as defined in src/agent-ops.mjs. No executable code, filesystem, network or custom importer permissions. Operations require user confirmation. Duplicate object IDs are rejected.

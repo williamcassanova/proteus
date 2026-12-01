@@ -1,0 +1,4 @@
+function db(){return new Promise((resolve,reject)=>{const r=indexedDB.open('proteus-projects',1);r.onupgradeneeded=()=>r.result.createObjectStore('projects',{keyPath:'id'});r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+async function op(mode,fn){const d=await db();try{return await new Promise((resolve,reject)=>{const tx=d.transaction('projects',mode),r=fn(tx.objectStore('projects'));tx.oncomplete=()=>resolve(r.result);tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)})}finally{d.close()}}
+export const projects={list:()=>op('readonly',s=>s.getAll()),get:id=>op('readonly',s=>s.get(id)),save:p=>op('readwrite',s=>s.put(p)),remove:id=>op('readwrite',s=>s.delete(id))};
+export async function packAudio(clips){return Promise.all(clips.map(async c=>{const {url,...meta}=c;const r=await fetch(url);if(!r.ok)throw Error('Audio unavailable');return {...meta,blob:await r.blob()}}))}

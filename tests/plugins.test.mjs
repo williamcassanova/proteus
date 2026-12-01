@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {validatePlugin,runPlugin} from '../src/plugins.mjs';
+const p=JSON.parse(readFileSync(new URL('../plugins/example.json',import.meta.url)));const s={duration:3,objects:[],tracks:[]};assert.equal(runPlugin(s,p,0).objects[0].metalness,1);assert.equal(s.objects.length,0);assert.throws(()=>validatePlugin({...p,apiVersion:2}));console.log('Plugin regression PASS');

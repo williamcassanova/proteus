@@ -13,3 +13,10 @@ jobs:
           for scene in projects/*.json; do python tools/validate.py "$scene"; done
       - run: |
           for script in src/*.js; do node --input-type=module --check < "$script"; done
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          for test in tests/*.test.mjs; do node "$test" || exit 1; done
+          for script in src/*.mjs; do node --check "$script" || exit 1; done

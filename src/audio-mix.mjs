@@ -1,0 +1,2 @@
+export function clipGain(c,t){const local=t-(c.start||0),length=c.duration||0;if(local<0||local>=length)return 0;return Math.max(0,Math.min(1,c.volume??1))*Math.min(1,c.fadeIn>0?local/c.fadeIn:1,c.fadeOut>0?(length-local)/c.fadeOut:1)}
+export function waveform(samples,bins=80){return Array.from({length:bins},(_,i)=>{let peak=0;for(let j=Math.floor(i*samples.length/bins);j<Math.floor((i+1)*samples.length/bins);j++)peak=Math.max(peak,Math.abs(samples[j]));return peak})}

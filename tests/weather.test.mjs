@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {weatherState,particleAt} from '../src/weather.mjs';
+assert.equal(weatherState({mode:'rain',strength:1}).count,600);assert.equal(weatherState({mode:'clear',hour:0}).daylight,.12);assert.ok(weatherState({mode:'fog'}).fog>0);assert.deepEqual(particleAt(1,2,'rain'),particleAt(1,2,'rain'));assert.ok(weatherState({mode:'storm'},6.9).flash>0);console.log('Weather PASS');

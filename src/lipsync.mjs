@@ -1,0 +1,2 @@
+export function speechEnvelope(samples,sampleRate,fps=30){const n=Math.max(1,Math.floor(sampleRate/fps)),out=[];for(let i=0;i<samples.length;i+=n){let sum=0;const end=Math.min(samples.length,i+n);for(let j=i;j<end;j++)sum+=samples[j]*samples[j];out.push(Math.min(1,Math.max(0,(Math.sqrt(sum/(end-i))-.015)*5)))}return out}
+export function mouthAt(clip,t){const local=t-(clip.start||0);if(local<0||local>=clip.duration||!clip.envelope?.length)return 0;const x=local*30,i=Math.floor(x),a=clip.envelope[i]||0,b=clip.envelope[i+1]||0;return a+(b-a)*(x-i)}

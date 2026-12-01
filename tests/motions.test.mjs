@@ -1,0 +1,1 @@
+import assert from 'node:assert/strict';import {motions,motionPose} from '../src/motions.mjs';assert.equal(motions.length,17);for(const m of motions)assert.ok(Object.values(motionPose(m,1)).flat().every(Number.isFinite));assert.notDeepEqual(motionPose('run',.1),motionPose('run',.2));console.log('Motion Library PASS');
