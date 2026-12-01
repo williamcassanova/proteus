@@ -135,19 +135,41 @@ test the connection, select a discovered model, and press Enter to generate a sc
 Keys remain in tab memory. The provider must support browser CORS.
 The browser panel uses the built-in director skill; use the CLI for the full Opuscar catalog.
 
-## Deploy to Vercel
+## Editor features at a glance
 
-1. Import this GitHub repository in Vercel.
-2. Select **Other** as framework preset.
-3. Keep the repository root as Root Directory.
-4. The included vercel.json runs the static build and publishes dist.
-5. Deploy. No environment variables are required for manual editing.
+| Workspace | Available tools |
+| --- | --- |
+| Modeling | Primitive meshes, vertex/edge/face editing, extrusion, inset, subdivision, mirror, OBJ/STL and self-contained GLB/glTF import |
+| Materials | Physical material presets, procedural surface textures, material nodes |
+| Animation | Keyframes, interpolation, timeline editing, articulated characters, motion presets, pose editing, paths and attachments |
+| World | Environment presets, terrain sculpting, vegetation, animated water, weather |
+| Cinematic | Camera shots, particles, color grading, vignette, bloom approximation, storyboard |
+| Audio & video | Audio clips, waveform, subtitle cues, basic lip sync, browser MP4/WebM export where supported |
+| Projects | Local project library, templates, autosave, asset library and version snapshots |
+| AI & extensions | OpenAI-compatible provider configuration, validated scene operations, declarative plugins |
+| Android | Standalone offline editor; native video saving and launcher branding under device testing |
 
-Use the AI panel to configure your own provider. Browser CORS and HTTPS requirements apply.
-Local Python/Chromium rendering is not available on the static website.
+## Available assets
 
-## Demo website deployment
-Import this repository in Vercel with the Other framework preset and repository root as Root Directory. The included vercel.json publishes only website/. No build or environment variables are required. The website is a landing page and illustrative motion preview; install the actual editor locally using Quick Start.
+Proteus includes **92 built-in model presets across **11 categories**, plus 10 illustrated characters and 10 articulated 3D character presets. Built-in models are procedural primitive assemblies, not a photorealistic mesh collection.
+
+| Category | Count | Models |
+| --- | ---: | --- |
+| Nature | 11 | Oak tree, Pine tree, Bush, Rock, Flower, Mushroom, Cactus, Log, Boulder, Reeds, Palm tree |
+| Architecture | 12 | House, Brick wall, Concrete wall, Window, Door, Floor tile, Column, Stairs, Wood wall, Roof panel, Shop stall, Tower |
+| Furniture | 17 | Table, Chair, Bed, Sofa, Cabinet, Bookshelf, Lamp, Desk, Stool, Coffee table, TV, Refrigerator, Kitchen counter, Rug, Plant pot, Nightstand, Mirror |
+| Outdoor | 10 | Fence, Bench, Street lamp, Road, Trash bin, Planter, Traffic cone, Bridge, Signpost, Tent |
+| Props | 10 | Book, Crate, Barrel, Cup, Laptop, Monitor, Clock, Vase, Basket, Suitcase |
+| Transport | 4 | Car, Truck, Boat, Cart |
+| Animals | 12 | Cat, Dog, Rabbit, Cow, Sheep, Pig, Horse, Chicken, Duck, Fish, Turtle, Butterfly |
+| Food | 6 | Apple, Orange, Bread, Cake, Plate, Bottle |
+| Electronics | 4 | Phone, Keyboard, Speaker, Camera |
+| Vegetation | 3 | Hedge, Garden grass, Flower bed |
+| Buildings | 3 | Apartment, Barn, Greenhouse |
+
+**Surface textures:** grass, leaf, bark, stone, dirt, wood, brick, plaster, concrete, tile, fabric.
+
+**Asset Hub:** browse public GitHub repositories and import compatible self-contained GLB/glTF files up to 10 MB. External assets retain their original licenses.
 
 ## License
 
