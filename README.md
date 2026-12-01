@@ -25,8 +25,8 @@ A lightweight browser-based animation workspace inspired by professional 3D edit
 
 ```bash
 pkg install git python nodejs ffmpeg
-git clone https://github.com/williamcassanova/stickworld-studio.git
-cd stickworld-studio
+git clone https://github.com/williamcassanova/proteus.git
+cd proteus
 python -m http.server 8790 --bind 127.0.0.1
 ```
 
