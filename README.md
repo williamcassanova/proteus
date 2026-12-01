@@ -144,3 +144,6 @@ The browser panel uses the built-in director skill; use the CLI for the full Opu
 
 Use the AI panel to configure your own provider. Browser CORS and HTTPS requirements apply.
 Local Python/Chromium rendering is not available on the static website.
+
+## Demo website deployment
+Import this repository in Vercel with the Other framework preset and repository root as Root Directory. The included vercel.json publishes only website/. No build or environment variables are required. The website is a landing page and illustrative motion preview; install the actual editor locally using Quick Start.
