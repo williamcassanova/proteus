@@ -1,0 +1,163 @@
+{
+  "duration": 8,
+  "width": 1280,
+  "height": 720,
+  "background": "#b9cbd8",
+  "camera": {
+    "position": [
+      5,
+      3,
+      7
+    ],
+    "target": [
+      0,
+      1,
+      0
+    ]
+  },
+  "objects": [
+    {
+      "id": "floor",
+      "type": "box",
+      "position": [
+        0,
+        -0.15,
+        0
+      ],
+      "scale": [
+        12,
+        0.3,
+        12
+      ],
+      "color": "#748d83"
+    },
+    {
+      "id": "actor",
+      "type": "rigCharacter",
+      "motion": "walk",
+      "position": [
+        -2,
+        0,
+        0
+      ],
+      "color": "#396e99"
+    },
+    {
+      "id": "sun",
+      "type": "light",
+      "position": [
+        4,
+        7,
+        3
+      ],
+      "intensity": 3
+    },
+    {
+      "id": "pedestal",
+      "type": "cylinder",
+      "position": [
+        2,
+        0.3,
+        -1
+      ],
+      "scale": [
+        0.6,
+        0.3,
+        0.6
+      ],
+      "color": "#b8a17a"
+    },
+    {
+      "id": "orb",
+      "type": "sphere",
+      "position": [
+        2,
+        1.2,
+        -1
+      ],
+      "scale": [
+        0.35,
+        0.35,
+        0.35
+      ],
+      "color": "#efb64c",
+      "metalness": 0.4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "actor",
+      "property": "position",
+      "keys": [
+        {
+          "t": 0,
+          "v": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 8,
+          "v": [
+            2,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orb",
+      "property": "position",
+      "keys": [
+        {
+          "t": 0,
+          "v": [
+            2,
+            1.2,
+            -1
+          ]
+        },
+        {
+          "t": 4,
+          "v": [
+            2,
+            1.8,
+            -1
+          ]
+        },
+        {
+          "t": 8,
+          "v": [
+            2,
+            1.2,
+            -1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "$camera",
+      "property": "position",
+      "keys": [
+        {
+          "t": 0,
+          "v": [
+            5,
+            3,
+            7
+          ]
+        },
+        {
+          "t": 8,
+          "v": [
+            0,
+            3,
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -4,25 +4,15 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('project');p.add_argument('action',choices=['inspect','apply','validate','create']);p.add_argument('--ops');a=p.parse_args()
 if pathlib.Path(a.project).name!=a.project or not a.project.endswith('.json'):p.error('Use a project JSON filename')
 f=ROOT/'projects'/a.project
-def validate(d):
- if not isinstance(d.get('duration'),(int,float)) or not 0<d['duration']<=3600:raise ValueError('Invalid duration')
- ids=[o['id'] for o in d['objects']]
- if len(ids)!=len(set(ids)):raise ValueError('Duplicate IDs')
- for o in d['objects']:
-  if o['type'] not in ['box','sphere','cylinder','cone','plane','light','character']:raise ValueError('Unsupported object type')
-  for k in ['position','rotation','scale']:
-   if k in o and (len(o[k])!=3 or not all(isinstance(x,(int,float)) for x in o[k])):raise ValueError(k)
- for tr in d.get('tracks',[]):
-  if tr['id'] not in ids+['$camera'] or tr['property'] not in ['position','rotation','scale','target']:raise ValueError('Invalid track')
-  ts=[k['t'] for k in tr['keys']]
-  if not ts or ts!=sorted(set(ts)) or min(ts)<0 or max(ts)>d['duration']:raise ValueError('Invalid keyframes')
-  if any(len(k['v'])!=3 for k in tr['keys']):raise ValueError('Invalid keyframe vector')
+from schema import validate
 def apply(d,ops):
  d=copy.deepcopy(d)
  for op in ops:
   action=op['op'];id=op.get('id')
   if action=='add':d['objects'].append(op['object'])
   elif action=='remove':
+   for child in d['objects']:
+    if child.get('parent')==id:child.pop('parent')
    d['objects']=[o for o in d['objects'] if o['id']!=id];d['tracks']=[t for t in d.get('tracks',[]) if t['id']!=id]
   elif action=='update':
    o=next(o for o in d['objects'] if o['id']==id)
