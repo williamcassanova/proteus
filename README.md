@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/proteus-icon.png" width="160" alt="Proteus logo">
+
 # PROTEUS
 
 **AI-first 3D & 2.5D Animation Workspace**
